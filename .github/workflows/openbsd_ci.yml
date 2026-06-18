@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Tests on OpenBSD with tcc
         id: tests-openbsd-tcc
         uses: cross-platform-actions/action@v1.0.0
@@ -59,7 +59,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Tests on OpenBSD with clang
         id: tests-openbsd-clang
         uses: cross-platform-actions/action@v1.0.0
